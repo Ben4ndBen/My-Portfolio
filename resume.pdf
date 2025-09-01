@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)file:///C:/PORTFOLIO/index.html# -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="./resume_files/style.css">
+    <link rel="stylesheet" href="./resume_files/all.min.css">
+    <link rel="stylesheet" href="./resume_files/owl.carousel.min.css">
+    <script src="./resume_files/jquery-3.5.1.min.js.download"></script>
+    <script src="./resume_files/typed.min.js.download"></script>
+    <script src="./resume_files/jquery.waypoints.min.js.download"></script>
+    <script src="./resume_files/owl.carousel.min.js.download"></script>
+</head>
+<body>
+   
+    <div class="scroll-up-btn">
+        <i class="fas fa-angle-up"></i>
+    </div>
+
+    <!-- navbar start -->
+    <nav class="navbar">
+        <div class="max-width">
+            <div class="logo"><a href="file:///C:/PORTFOLIO/index.html#">Portfo<span>lio.b3n</span></a></div>
+            <ul class="menu">
+                <li><a href="file:///C:/PORTFOLIO/index.html#home" class="menu-btn">Home</a></li>
+                <li><a href="file:///C:/PORTFOLIO/index.html#about" class="menu-btn">About</a></li>
+                <li><a href="file:///C:/PORTFOLIO/index.html#hobby" class="menu-btn">Hobby</a></li>
+                <li><a href="file:///C:/PORTFOLIO/index.html#skills" class="menu-btn">Skills</a></li>
+                <li><a href="file:///C:/PORTFOLIO/index.html#contact" class="menu-btn">Contact</a></li>
+            </ul>
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    <!-- navbar end -->
+
+    <!-- home section start -->
+    <section class="home" id="home">
+        <div class="max-width">
+            <div class="home-content">
+                <div class="text-1">Hello, my name is</div>
+                <div class="text-2">Paul "BenLhaden" Cariaso</div>
+                <div class="text-3">An Aspiring VA <span class="typing"></span></div>
+                <a href="file:///C:/PORTFOLIO/index.html#">Sincharen nyu yaken</a>
+            </div>
+        </div>
+    </section>
+    <!-- about section start -->
+    <section class="about" id="about">
+        <div class="max-width">
+            <h2 class="title">Kumaput jaken</h2>
+            <div class="about-content">
+                <div class="column left">
+                    <img src="./resume_files/kanayan.jpg" alt="">
+                </div>
+                <div class="column right">
+                    <div class="text">I'm Ben <span class="typing-2"></span></div>
+                    <p>I’m a 3rd-year BS Information Technology student at BSC, and an aspiring freelancer and Virtual Assistant. My goal is to support entrepreneurs and Businesses with reliable and organized assistance, giving them more time to focus on what truly matters.
+
+I may still be starting out, but I’m committed to learning, adapting, and growing. For me, freelancing isn’t just about tasks, it’s about building trust and making work and life a little lighter for the people I serve.</p>
+                    
+                       <a href="file:///C:/PORTFOLIO/resume.pdf" download="Benedict_Cariaso_Resume">Download CV</a>
+                       <a href="file:///C:/PORTFOLIO/index.html#">Back to home</a>
+                
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- services section start -->
+    <section class="hobby" id="hobby">
+        <div class="max-width">
+            <h2 class="title">Nu Hobby kusa</h2>
+            <div class="serv-content">
+                <div class="card">
+                    <div class="box">
+                        <i class="fas fa-paint-brush"></i>
+                        <div class="text">Violin</div>
+                        <p>Focus on honing my craft and art in this instrument</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="box">
+                        <i class="fas fa-chart-line"></i>
+                        <div class="text">Guitar</div>
+                        <p>Rarely playing this instrument, but still aiming to hone my skills.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="box">
+                        <i class="fas fa-code"></i>
+                        <div class="text">Gaming &amp; Joyride</div>
+                        <p>"Calmness amidst the storm".</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- skills section start -->
+    <section class="skills" id="skills">
+        <div class="max-width">
+            <h2 class="title">My skills</h2>
+            <div class="skills-content">
+                <div class="column left">
+                    <div class="text">Additional info jaken.</div>
+                    <div>
+                        <li>BirthDate: May 4, 2005</li>
+                        <li>Age: 19</li>
+                        <li>Status: Single</li>
+                        <li>Occupation: Student</li>
+                        <li>Favorite Color: Black</li>
+                        <li>Favorite food: Nilaneg a arayu</li>
+                    </div>
+                    <a href="file:///C:/PORTFOLIO/index.html#">Going back</a>
+                </div>
+                <div class="column right">
+                    <div class="bars">
+                        <div class="info">
+                            <span>Graphic Design</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="line html"></div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <span>Admin Support</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="line css"></div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <span>Web Design</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="line js"></div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <span>Calendar Management</span>
+                            <span>100%</span>
+                        </div>
+                        <div class="line php"></div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <span>Photo editing</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="line mysql"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- contact section start -->
+    <section class="contact" id="contact">
+        <div class="max-width">
+            <h2 class="title">Cantact mu yken</h2>
+            <div class="contact-content">
+                <div class="column left">
+                    <div class="text">Pachahap</div>
+                    <p>Pirmi kuava isturbuhun, my time my rules</p>
+                    <div class="icons">
+                        <div class="row">
+                            <i class="fas fa-user"></i>
+                            <div class="info">
+                                <div class="head">Name</div>
+                                <div class="sub-title">Benedict Cariaso</div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="info">
+                                <div class="head">Address</div>
+                                <div class="sub-title">Brgy.Uvoy Mahatao, Batanes</div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <i class="fas fa-envelope"></i>
+                            <div class="info">
+                                <div class="head">Email</div>
+                                <div class="sub-title">he82u28@gmail.com</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="column right">
+                    <div class="text">Message me</div>
+                    <form action="file:///C:/PORTFOLIO/index.html#">
+                        <div class="fields">
+                            <div class="field name">
+                                <input type="text" placeholder="Name" required="">
+                            </div>
+                            <div class="field email">
+                                <input type="email" placeholder="Email" required="">
+                            </div>
+                        </div>
+                        <div class="field">
+                            <input type="text" placeholder="Subject" required="">
+                        </div>
+                        <div class="field textarea">
+                            <textarea cols="30" rows="10" placeholder="Message.." required=""></textarea>
+                        </div>
+                        <div class="button-area">
+                            <button type="submit">Send message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- footer section start -->
+    <footer>
+        <span>Created By <a href="https://www.facebook.com/paul.cariaso.2024">P.B Cariaso</a> | <span class="far fa-copyright"></span> 2020 All rights reserved.</span>
+    </footer>
+    <script src="file:///C:/PORTFOLIO/script.js"></script>
+
+</body></html>
